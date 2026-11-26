@@ -1,0 +1,95 @@
+Set-up phase
+Begin the "set-up
+phase" after you
+build the game map.
+Everyone chooses
+a color and takes the
+corresponding game
+pieces:
+• 5 settlements;
+• 4 cities;
+• 15 roads; and
+• 1 building costs card.
+Sort the resource cards into 5 stacks and place them face up
+beside the board.
+Shuffle the development cards and place them face down
+beside the resource cards.
+Place the 2 special cards and the dice beside the board.
+Place the robber in the desert.
+The set-up phase has 2 rounds. Each player builds 1 road and
+1 settlement per round.
+
+Round One
+Each player rolls both dice. The
+player who rolls highest is the starting
+player and begins.
+The starting player places a
+settlement on an unoccupied
+intersection of their choice, then
+places a road adjacent to this settlement.
+The other players then follow clockwise.
+Everyone places 1 settlement and 1 adjoining road.
+Important: When placing all other settlements, the Distance
+Rule always applies!
+
+Round Two
+Once all players have built their first settlement, the player
+who went last in the first round begins round two. That player
+builds their second settlement and its adjacent road.
+Important: After the starting player builds, the other players
+follow counterclockwise, so the starting player in round
+one places their second settlement last.
+The second settlement can be placed on any unoccupied
+intersection, as long as the Distance Rule is observed. It
+doesn't have to connect to the first settlement. The second road
+must attach to the second settlement (pointing in any of the 3
+directions).
+Each player receives their starting resources immediately after
+building their second settlement. For each terrain hex adjacent
+to this second settlement, take a corresponding resource card
+from the supply.
+Note: The starting player (the last to place their second
+settlement) begins the game: That player rolls both dice for
+resource production. You can find helpful tips about the setup phase under "Tactics."
+
+
+Set-up, variable
+Assemble the frame as outlined on pages 2-3.
+Note: If you want to vary relative harbor locations slightly,
+just shuffle the order of the frame pieces and do not place
+the random harbor
+pieces.
+Turn the terrain hexes
+face down. Shuffle the
+terrain hexes.
+1. Randomly place
+the terrain tiles face
+up inside the frame.
+2. Now take the
+9 harbor pieces (the
+small 5-sided pieces
+with ships on them)
+and randomly place
+one on top of each
+harbor on the frame.
+3. Place the 18 number tokens:
+• Sort the number
+tokens beside the
+board, letter side
+face up.
+• Place 1 token on
+each land hex. Start
+at a corner of the
+island. Place the
+number tokens on
+the terrain hexes in
+alphabetical order,
+proceeding counterclockwise toward the center. Skip the desert.
+Important: Alternatively, you can use a fully random set-up.
+Place 1 token on each land hex. Start at one corner of the
+island, and place the number tokens in random order. In
+such case, the tokens with the red numbers must not be next
+to each other. You may have to swap tokens to ensure that no
+red numbers are on adjacent hexes.
+Note: The desert never gets a number token. It should be
+skipped.

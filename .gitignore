@@ -134,5 +134,6 @@ tools/custom-gcl.hash
 !packages/typescript/vendor/**/*.txt
 !tsc/testdata/submoduleAccepted.txt
 !tsc/testdata/submoduleTriaged.txt
-
+rag/qdrant_data/
+rag/qdrant_data.zip
 **/credentials.ts
